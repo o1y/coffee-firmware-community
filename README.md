@@ -21,17 +21,12 @@ and no firmware downloads.
 The firmware has only been tested on EU versions of the Primus. It is not
 compatible with the Slim or any other model or regional version.
 
-## Getting the firmware
-
-The firmware isn't available to the public yet. Issues and discussions asking
-for a download or an invite will be closed with a link to this paragraph.
-
 ## Before you post
 
 - **Search first.** Someone may already have reported it; add what you know to
   that issue instead.
 - **One problem per issue**, in English.
-- **Never post an invite code, or a photo of the activation QR code.**
+- **Never post a photo of the activation QR code.**
 - **A photo of the screen** is often the most useful thing you can attach.
 
 ## Security
